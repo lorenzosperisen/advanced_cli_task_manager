@@ -1,9 +1,9 @@
 import json
 import os
 from task_manager.logger import setup_logger
+from task_manager.config import TASKS_FILE_PATH
 
-# Récupère le chemin du fichier depuis la variable d'environnement, ou utilise "tasks.json" par défaut
-TASKS_FILE = os.getenv("TASKS_FILE_PATH", "tasks.json")
+TASKS_FILE = TASKS_FILE_PATH
 logger = setup_logger()
 
 def load_tasks():
