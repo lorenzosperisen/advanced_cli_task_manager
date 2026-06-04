@@ -1,0 +1,7 @@
+2026-06-04 14:56:46,537 - task_manager - ERROR - Le fichier tasks.json est corrompu.
+2026-06-04 14:56:46,538 - task_manager - INFO - Tâche ajoutée avec succès [ID: 1] - Acheter le pain (Priorité: high)
+2026-06-04 14:57:07,952 - task_manager - INFO - Tâche ajoutée avec succès [ID: 2] - Faire les TP de DevOps (Priorité: medium)
+2026-06-04 14:57:21,160 - task_manager - INFO - Consultation de la liste des tâches (2 trouvées).
+2026-06-04 14:58:34,382 - task_manager - INFO - Tâche ajoutée avec succès [ID: 1] - Acheter du lait (Priorité: low)
+2026-06-04 14:58:34,397 - task_manager - INFO - Tâche ajoutée avec succès [ID: 1] - Tâche à supprimer (Priorité: high)
+2026-06-04 14:58:34,413 - task_manager - INFO - Tâche [ID: 1] supprimée avec succès.
